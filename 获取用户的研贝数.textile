@@ -1,0 +1,8 @@
+请求地址 http://localhost:20018/user/getUserAmountCount
+请求方式 GET
+返回结果：
+{
+    "code": 0,
+    "error": "",
+    "data": 0  //研贝数
+}
