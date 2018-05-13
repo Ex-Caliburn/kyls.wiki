@@ -1,0 +1,25 @@
+请求地址：
+
+
+
+请求地址：http://localhost:20018/user/getUserInfo
+请求方式：GET
+参数 session-id
+
+
+返回参数
+{
+    "code": 0,
+    "error": "",
+    "data": {
+        "userId": 2,
+        "openId": "oVxGl5IaxIjEiCJygEa54DIj-oKU",
+        "userName": "夏壮",
+        "inviteCode": "qcacaa", //用户邀请码，
+        "creditScore": 10, //信誉分  
+        "amountCount": 0, //研呗
+        "creditScoreStatus": null,//当前信誉分的变化 给的字符串 null 就是没有的意思
+        "starLevel": 0, //星级 如果小于60 现在返回0
+        "userType": 1 //用户类型
+    }
+}
