@@ -1,0 +1,8 @@
+请求地址：http://localhost:20018/user/undergraduatePraise?pg_user_id=8  //本科生取消点赞和点赞是同一个接口
+请求方式： get
+返回结果
+{
+    "code": 0,
+    "error": "",
+    "data": "OK"
+}
