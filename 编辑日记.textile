@@ -1,0 +1,15 @@
+请求地址：http://127.0.0.1:20018/diary/editDiary
+请求方式：POST
+请求参数：
+{
+	"diaryId":1,
+	"userId":1,
+    "content":"1121212",
+    "pictures":"12313213131"
+}
+请求结果
+{
+    "code": 0,
+    "error": "",
+    "data": "编辑日记成功"
+}
