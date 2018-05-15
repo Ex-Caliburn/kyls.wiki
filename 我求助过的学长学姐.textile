@@ -7,24 +7,17 @@
     "error": "",
     "data": [
         {
-            "questionId": 31,
-            "question": "哈玻璃旅途",
-            "answer": null,
-            "postU": {
-                "userName": "来了",
-                "schoolName": "河北医科大学",
-                "majorName": "教育法学\t040111"
-            }
+            "count": 1,
+            "pageSize": 10,
+            "pageNum": 1
         },
         {
-            "questionId": 5,
+            "questionId": 2,
             "question": "试试事实上",
             "answer": "答问测试",
-            "postU": {
-                "userName": "来了",
-                "schoolName": "河北医科大学",
-                "majorName": "教育法学\t040111"
-            }
+            "majorName": "水利工程\t081500",
+            "userName": "夏壮",
+            "schoolName": "北京大学"
         }
     ]
 }
