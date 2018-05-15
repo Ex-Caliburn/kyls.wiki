@@ -1,0 +1,19 @@
+
+请求路径：/medal/getUserMedal 
+请求方式：GET 
+参数：无 
+返回结果:
+{
+    "code":0,
+    "error":"",
+    "data":[
+        {
+            "id":1,
+            "userId":2,
+            "medalId":2,
+            "isReceiveReward":1,
+            "createdAt":"2018-05-05 21:01"
+        }
+    ]
+}
+字段说明：isReceiveReward 1:没有领取过奖励，2领取过奖励，3没有奖励
