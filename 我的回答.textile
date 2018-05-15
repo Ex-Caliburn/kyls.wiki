@@ -14,14 +14,17 @@
     "error": "",
     "data": [
         {
+            "count": 1,
+            "pageSize": 10,
+            "pageNum": 1
+        },
+        {
             "questionId": 2,
             "question": "试试事实上",
             "answer": "答问测试",
-            "postU": {
-                "userName": "夏壮",
-                "schoolName": "北京大学",
-                "majorName": "水利工程\t081500"
-            }
+            "majorName": "水利工程\t081500",
+            "userName": "夏壮",
+            "schoolName": "北京大学"
         }
     ]
 }
