@@ -1,0 +1,27 @@
+请求地址：http://localhost:20018/answer/myAnswer
+请求方式：Post
+
+请求参数 
+{
+"pageNum":1,
+"pageSize":10
+}
+
+
+返回结果：
+{
+    "code": 0,
+    "error": "",
+    "data": [
+        {
+            "questionId": 2,
+            "question": "试试事实上",
+            "answer": "答问测试",
+            "postU": {
+                "userName": "夏壮",
+                "schoolName": "北京大学",
+                "majorName": "水利工程\t081500"
+            }
+        }
+    ]
+}
