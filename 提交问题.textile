@@ -1,0 +1,24 @@
+## http://127.0.0.1:20018//question/submit 
+## POST
+##参数
+`{
+	"userId":1,
+	"answerUserId":2, //悬赏问题时不用传回答人id
+	"content":"试试事实上",
+	"pictures":"111.jsp",
+	"questionType":1,
+        "rewardMoney":100, //研贝，悬赏时传
+        "degreeNature":1,//学位性质 学位性质 1学术型、2专业型
+        "studyMode":1,//学习方式 1:全日制、2:非全日制
+        "publicSubjectId":1,;//初试公共科目匹配
+        "schoolId":1, //学校id
+        "majorId":1  //专业id
+
+}
+
+## 返回值
+`{
+    "code": 0,
+    "error": "",
+    "data": "提问成功"
+}`
