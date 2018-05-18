@@ -1,0 +1,17 @@
+## http://127.0.0.1:20018//question/submit 
+## POST
+##参数
+`{
+        "answerUserId":1,//研究生Id
+	"content":"试试事实上",
+	"pictures":"111.jsp",
+       "questionType":1//1.聊天类型，2：电话，3面聊 
+
+}
+
+## 返回值
+`{
+    "code": 0,
+    "error": "",
+    "data": "提问成功"
+}`
