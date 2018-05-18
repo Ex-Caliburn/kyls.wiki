@@ -13,19 +13,27 @@
 {
     "code": 0,
     "error": "",
-    "data": [
-        {
-            "count": 1,
-            "pageSize": 10,
-            "pageNum": 1
-        },
-        {
-            "questionId": 2,
-            "question": "试试事实上",
-            "answer": "答问测试",
-            "majorName": "水利工程\t081500",
-            "userName": "夏壮",
-            "schoolName": "北京大学"
-        }
-    ]
+    "data": {
+        "count": 2,
+        "list": [
+            {
+                "faceUrl": "https://wx.qlogo.cn/mmopen/vi_32/UXXWeP8KqJ7VMWToVFVAibibsXm79jpNfh6kTMd4Ae4at3rSRXNgxhG4zA8DrZ7F7enVtOWicibAoZaxQ0tuvzArGA/0",
+                "questionId": 38,
+                "question": "21321321323213",
+                "answer": null,
+                "majorName": "计算机系统结构\t077501",
+                "userName": "夏壮",
+                "schoolName": "华北计算机系统工程研究所"
+            },
+            {
+                "faceUrl": "https://wx.qlogo.cn/mmopen/vi_32/UXXWeP8KqJ7VMWToVFVAibibsXm79jpNfh6kTMd4Ae4at3rSRXNgxhG4zA8DrZ7F7enVtOWicibAoZaxQ0tuvzArGA/0",
+                "questionId": 2,
+                "question": "试试事实上",
+                "answer": "答问测试",
+                "majorName": "计算机系统结构\t077501",
+                "userName": "夏壮",
+                "schoolName": "华北计算机系统工程研究所"
+            }
+        ]
+    }
 }
