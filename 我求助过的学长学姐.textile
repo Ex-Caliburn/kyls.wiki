@@ -5,21 +5,38 @@
 {
     "code": 0,
     "error": "",
-    "data": [
-        {
-            "count": 1,
-            "pageSize": 10,
-            "pageNum": 1
-        },
-        {
-            "questionId": 2,
-            "question": "试试事实上",
-            "answer": "答问测试",
-            "majorName": "水利工程\t081500",
-            "userName": "夏壮",
-            "schoolName": "北京大学"
-        }
-    ]
+    "data": {
+        "count": 3,
+        "list": [
+            {
+                "faceUrl": "https://wx.qlogo.cn/mmopen/vi_32/Q0j4TwGTfTKPPSrzVYf4q4Xs0t70It4l6s6s5J7pCSia2n8GibweNuE3n48GsPM4KzYnv4nItRwczJVFTogHMYDg/0",
+                "questionId": 43,
+                "question": "试试事实上",
+                "answer": null,
+                "majorName": "微生物与生化药学\t078005",
+                "userName": "每天学霸",
+                "schoolName": "沈阳药科大学"
+            },
+            {
+                "faceUrl": "https://wx.qlogo.cn/mmopen/vi_32/Q0j4TwGTfTKPPSrzVYf4q4Xs0t70It4l6s6s5J7pCSia2n8GibweNuE3n48GsPM4KzYnv4nItRwczJVFTogHMYDg/0",
+                "questionId": 31,
+                "question": "哈玻璃旅途",
+                "answer": null,
+                "majorName": "微生物与生化药学\t078005",
+                "userName": "每天学霸",
+                "schoolName": "沈阳药科大学"
+            },
+            {
+                "faceUrl": "https://wx.qlogo.cn/mmopen/vi_32/Q0j4TwGTfTKPPSrzVYf4q4Xs0t70It4l6s6s5J7pCSia2n8GibweNuE3n48GsPM4KzYnv4nItRwczJVFTogHMYDg/0",
+                "questionId": 5,
+                "question": "试试事实上",
+                "answer": "答问测试",
+                "majorName": "微生物与生化药学\t078005",
+                "userName": "每天学霸",
+                "schoolName": "沈阳药科大学"
+            }
+        ]
+    }
 }
 
 
