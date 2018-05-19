@@ -1,0 +1,15 @@
+请求地址：http://localhost:20018/answer/updateAnswer
+请求方式：GET
+请求参数：
+{
+	"answerId":1,
+	"answerContent":"哈哈哈哈",
+	"answerPictures":"1213131313ddddd"
+	
+}
+返回结果：
+{
+    "code": 0,
+    "error": "",
+    "data": "操作成功"
+}
