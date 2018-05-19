@@ -5,7 +5,7 @@
 {
 "pageNum":1,
 "pageSize":10，
-"answer_status":1 //1 回答中 2 已回答
+"answerStatus":1 //1 回答中 2 已回答
 }
 
 
