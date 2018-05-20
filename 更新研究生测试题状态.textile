@@ -1,0 +1,4 @@
+请求地址：/user/updateUserQuestionTestStatus
+请求方式:GET
+如果通过就调这个接口就好 不需要其他操作。
+
