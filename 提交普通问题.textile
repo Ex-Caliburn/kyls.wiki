@@ -5,6 +5,7 @@
         "answerUserId":1,//研究生Id
 	"content":"试试事实上",
 	"pictures":"111.jsp",
+        "rewardMoney":1, 金额
        "questionType":1//1.聊天类型，2：电话，3面聊 
 
 }
