@@ -10,6 +10,8 @@
 请求方式：get
 
 
-3.
+3.获取研究生的详细信息
+请求地址：http://localhost:20020/user/getPostgraduateDetailInfoByUserId?pgUserId=14
+请求方式：get
 
 
