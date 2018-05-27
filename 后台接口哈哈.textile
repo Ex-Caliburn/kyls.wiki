@@ -14,4 +14,12 @@
 请求地址：http://localhost:20020/user/getPostgraduateDetailInfoByUserId?pgUserId=14
 请求方式：get
 
+4.更新研究生状态 待审核研究生 
+请求地址：http://localhost:20020/user/updatePostgraduateStatus?pgUserId=2
+请求方式：get
+
+5.用户投诉接口
+请求地址：http://localhost:20020/complain/list?pageSize=10&pageNum=1
+请求方式：get
+6.用户
 
