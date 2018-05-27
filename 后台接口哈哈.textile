@@ -18,8 +18,11 @@
 请求地址：http://localhost:20020/user/updatePostgraduateStatus?pgUserId=2
 请求方式：get
 
-5.用户投诉接口
+5.研究生投诉接口
 请求地址：http://localhost:20020/complain/list?pageSize=10&pageNum=1
 请求方式：get
-6.用户
+
+6.本科生反馈
+请求地址：http://localhost:20020//feedback/list?pageSize=10&pageNum=1
+请求方式：get
 
